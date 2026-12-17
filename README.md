@@ -1,69 +1,46 @@
-<div align="center">
-  <img src="https://belaraby-five.vercel.app/logo.png" alt="Belaraby Logo" width="200" />
-  <h1>Bl3araby – E-Commerce Platform</h1>
-  <p>Celebrating Arabic heritage through a seamless online shopping experience.</p>
-  <a href="https://www.bl3araby.store/" target="_blank">
-    <strong>🔗 Visit the Live Website</strong>
-  </a>
-</div>
+# Bl3araby
 
----
+A bilingual e-commerce website for Bl3araby, an Egyptian clothing brand inspired by the Arabic language and heritage.
 
-## 🎯 Purpose
+**[Visit bl3araby.store](https://www.bl3araby.store/)**
 
-_Bl3araby_ is more than just a clothing brand—it's a statement of identity, culture, and pride. Born from a deep appreciation for the richness of the Arabic language and heritage, we produce thoughtfully crafted clothing that speak from the heart and wear our culture with pride.
+> This is an overview of freelance client work. The source code is private.
 
----
+<!-- Add a screenshot as assets/home.png, then uncomment:
+![Bl3araby homepage](assets/home.png)
+-->
 
-## 🛠️ Tech Stack
+## Features
 
-> **Built with Modern Web Technologies**
+### Storefront
+- Product browsing, shopping cart and checkout
+- User accounts with JWT authentication
+- Arabic and English language switching
+- Responsive design for mobile and desktop
 
-- ⚛️ **Next.js** – React-powered web framework for fast and dynamic pages
-- 🎨 **Tailwind CSS** – Utility-first styling for modern UI
-- 🗄️ **MongoDB** – Flexible NoSQL database for product and user management
-- 🛡️ **JWT Authentication** – Secure login and user sessions
-- ☁️ **Vercel** – Cloud hosting and continuous deployment
+### Admin dashboard
+- User management
+- Product management
+- Order management
+- Promo code management
 
----
+## My Role
 
-## 🌟 Key Features
+I was the full-stack developer on the project, responsible for:
 
-- 🌍 On the spot Arabic/English translation
-- 🎨 Beautiful, responsive design tailored for all devices
-- 🛍️ Dynamic product listing with cultural storytelling
-- 🧾 Shopping cart and streamlined checkout process
-- 🔐 Secure user login and session management
-- 🛠️ Admin dashboard for product & order management
+- Frontend and backend architecture
+- UI implementation and responsive design
+- API development and database integration
+- Deployment on Vercel
 
----
+## Tech Stack
 
-## 👨‍💻 My Role
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-As the **full-stack developer**, I handled:
-- 🏗️ Full project architecture (Frontend & Backend)
-- 🖌️ User interface design and responsiveness
-- 🔄 API development and database integration
-- 🚀 Deployment and production optimization
+## Contact
 
----
-
-## 🔒 Source Code
-
-> **The source code for this project is private to respect client confidentiality.**
-
-If you'd like to discuss similar projects or collaboration opportunities, feel free to contact me through john.f.roufaeil@gmail.com or connect with me through [LinkedIn](https://www.linkedin.com/in/john-roufaeil).
-
----
-
-## 🙌 Acknowledgments
-
-Special thanks to **Bl3araby** team for trusting me with this project.
-
----
-
-<div align="center">
-  <a href="https://bl3araby.store/" target="_blank">
-    👉 <strong>Explore the Live Website</strong> 👈
-  </a>
-</div>
+[Portfolio](https://john-roufaeil.github.io) · [LinkedIn](https://www.linkedin.com/in/john-roufaeil) · [Upwork](https://www.upwork.com/freelancers/~01ed44a38af240676c) · [Email](mailto:john.f.roufaeil@gmail.com)
